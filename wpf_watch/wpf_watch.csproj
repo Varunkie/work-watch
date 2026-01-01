@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>favicon.ico</ApplicationIcon>
+    <AssemblyName>SnoopyWatch</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="c477ef57798d16bc8a2c71618c7dafaf.jpg" />
+    <None Remove="icons8-fisgón-48.png" />
+    <None Remove="snoopy-logo-png_seeklogo-128520.png" />
+    <None Remove="zzz-sleeping.gif" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="favicon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="c477ef57798d16bc8a2c71618c7dafaf.jpg" />
+    <Resource Include="icons8-fisgón-48.png" />
+    <Resource Include="snoopy-logo-png_seeklogo-128520.png" />
+    <Resource Include="zzz-sleeping.gif" />
+  </ItemGroup>
+
+</Project>
